@@ -1,0 +1,1 @@
+x11 forwarding request failed on channel 0
