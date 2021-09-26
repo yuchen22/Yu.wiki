@@ -1,1 +1,1 @@
-none
+Unexpectedly, hatred and resentment blinded my eyes
